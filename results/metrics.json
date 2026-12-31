@@ -1,0 +1,9 @@
+{
+  "dataset": "CIFAR-10 (50000 train / 10000 test)",
+  "model": "LeNet-style CNN (conv1 3->6, conv2 6->16, fc 576->120->84->10)",
+  "epochs": 20,
+  "batch_size": 128,
+  "best_test_accuracy": 0.662,
+  "final_test_accuracy": 0.662,
+  "final_test_loss": 0.9691
+}
